@@ -17,7 +17,7 @@ Tu flujo de Facturas tiene un token de API expuesto. Necesitas:
 3. Haz clic en **"Add Variable"**
 4. Completa:
    - **Name:** `LLAMAINDEX_API_KEY`
-   - **Value:** `llx-Ot21EmLRuAytVXAld3PB8yTGYYKVFGIGoKOW3hFp2GQ7JnQI`
+   - **Value:** `TU_LLAMAINDEX_API_KEY`
 5. **Save**
 
 **Nota:** Después de esto, regenera el token en LlamaIndex para máxima seguridad.
@@ -35,7 +35,7 @@ Tu flujo de Facturas tiene un token de API expuesto. Necesitas:
 3. **En cada nodo:**
    - Click en **"Headers"** (parte superior)
    - Busca el campo **Authorization**
-   - **ANTES:** `Bearer llx-Ot21EmLRuAytVXAld3PB8yTGYYKVFGIGoKOW3hFp2GQ7JnQI`
+   - **ANTES:** `Bearer TU_LLAMAINDEX_API_KEY`
    - **DESPUÉS:** `Bearer {{ $env.LLAMAINDEX_API_KEY }}`
    - **Save** (Ctrl+S)
 

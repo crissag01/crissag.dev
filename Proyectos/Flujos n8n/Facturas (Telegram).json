@@ -242,7 +242,7 @@
             },
             {
               "name": "Authorization",
-              "value": "Bearer llx-Ot21EmLRuAytVXAld3PB8yTGYYKVFGIGoKOW3hFp2GQ7JnQI"
+              "value": "Bearer TU_LLAMAINDEX_API_KEY"
             }
           ]
         },
@@ -280,7 +280,7 @@
             },
             {
               "name": "Authorization",
-              "value": "Bearer llx-Ot21EmLRuAytVXAld3PB8yTGYYKVFGIGoKOW3hFp2GQ7JnQI"
+              "value": "Bearer TU_LLAMAINDEX_API_KEY"
             }
           ]
         },
@@ -373,7 +373,7 @@
             },
             {
               "name": "Authorization",
-              "value": "Bearer llx-Ot21EmLRuAytVXAld3PB8yTGYYKVFGIGoKOW3hFp2GQ7JnQI"
+              "value": "Bearer TU_LLAMAINDEX_API_KEY"
             }
           ]
         },

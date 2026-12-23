@@ -4,7 +4,7 @@
 Los flujos de n8n `Facturas (Telegram)` y `Facturas (Whatsapp)` tienen el token de LlamaIndex hardcodeado en plain text.
 
 **Tokens encontrados:**
-- LlamaIndex: `llx-Ot21EmLRuAytVXAld3PB8yTGYYKVFGIGoKOW3hFp2GQ7JnQI` (3 instancias por archivo)
+- LlamaIndex: `TU_LLAMAINDEX_API_KEY` (3 instancias por archivo)
 
 ---
 
@@ -17,7 +17,7 @@ Los flujos de n8n `Facturas (Telegram)` y `Facturas (Whatsapp)` tienen el token 
 3. Crea estas variables:
 
 ```
-LLAMAINDEX_API_KEY = llx-Ot21EmLRuAytVXAld3PB8yTGYYKVFGIGoKOW3hFp2GQ7JnQI
+LLAMAINDEX_API_KEY = TU_LLAMAINDEX_API_KEY
 ```
 
 ### Paso 2: Reemplazar en cada nodo HTTP
@@ -35,7 +35,7 @@ En `Facturas (Telegram)` y `Facturas (Whatsapp)`:
 ```json
 {
   "name": "Authorization",
-  "value": "Bearer llx-Ot21EmLRuAytVXAld3PB8yTGYYKVFGIGoKOW3hFp2GQ7JnQI"
+  "value": "Bearer TU_LLAMAINDEX_API_KEY"
 }
 ```
 

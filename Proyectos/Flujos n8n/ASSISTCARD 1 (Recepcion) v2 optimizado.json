@@ -866,7 +866,7 @@
     },
     {
       "parameters": {
-        "url": "https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718/datos/oportuno?token=e86740465f79a429e252051599fc86d3e51655abbb1c18a2d0ac50108b5c80f4 ",
+        "url": "https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718/datos/oportuno?token=TU_TOKEN ",
         "options": {}
       },
       "type": "n8n-nodes-base.httpRequest",
