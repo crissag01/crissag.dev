@@ -1,33 +1,17 @@
 import { useLanguage } from '../i18n/LanguageContext'
 import { FlowBanner } from './FlowBanner'
+import { track } from '../analytics'
 import './Hero.css'
-
-const FREELANCER_PROFILE_URL = 'https://www.freelancer.mx/u/crisAgdev?frm=crisAgdev&sb=t'
 
 export function Hero() {
   const { t } = useLanguage()
-  const technologies = [
-    'Python',
-    'n8n',
-    'APIs',
-    'JavaScript',
-    'React',
-    'Node.js',
-    'TypeScript',
-    'Claude AI',
-    'Automation'
-  ]
-
   const stack = [
     { name: 'Python', icon: '/stack/python.svg' },
     { name: 'JavaScript', icon: '/stack/javascript.svg' },
     { name: 'React', icon: '/stack/react.svg' },
     { name: 'Node.js', icon: '/stack/nodejs.svg' },
     { name: 'TypeScript', icon: '/stack/typescript.svg' },
-    { name: 'HTML5', icon: '/stack/html5.svg' },
     { name: 'Docker', icon: '/stack/docker.svg' },
-    { name: 'Linux', icon: '/stack/linux.svg' },
-    { name: 'Git', icon: '/stack/git.svg' },
     { name: 'APIs', icon: '/stack/api.svg' },
     { name: 'n8n', icon: '/stack/n8n.svg' },
     { name: 'WhatsApp/Telegram Bots', icon: '/stack/bots.svg' },
@@ -36,8 +20,6 @@ export function Hero() {
     { name: 'OpenAI', icon: '/stack/openai.svg' },
     { name: 'PostgreSQL/MySQL', icon: '/stack/database.svg' },
     { name: 'Google Sheets', icon: '/stack/google-sheets.svg' },
-    { name: 'WordPress', icon: '/stack/wordpress.svg' },
-    { name: 'cPanel', icon: '/stack/cpanel.svg' },
   ]
 
   return (
@@ -65,11 +47,10 @@ export function Hero() {
               {/* Información Principal */}
               <div className="profile-info">
               <div className="profile-header">
-                <h1 className="profile-name">Cristofer Aguilar</h1>
-                <span className="verified-badge">✓</span>
+                <p className="profile-name">Cristofer Aguilar</p>
               </div>
 
-              <p className="profile-title">{t('hero.title')}</p>
+              <h1 className="profile-title">{t('hero.title')}</h1>
 
               <div className="profile-location">
                 {t('hero.location')}
@@ -79,18 +60,9 @@ export function Hero() {
                 {t('hero.description')}
               </div>
 
-              <div className="technologies-badges">
-                {technologies.map((tech) => (
-                  <span key={tech} className="tech-badge">
-                    {tech}
-                  </span>
-                ))}
-              </div>
-
               <div className="profile-actions">
-                <a href="#contact" className="btn-primary">{t('hero.contactCta')}</a>
+                <a href="#contact" className="btn-primary" onClick={() => track('cta_clicked', { location: 'hero' })}>{t('hero.contactCta')}</a>
                 <a href="#client-projects" className="btn-secondary">{t('hero.projectsCta')}</a>
-                <a href={FREELANCER_PROFILE_URL} target="_blank" rel="noopener noreferrer" className="btn-secondary">{t('hero.freelancerCta')}</a>
               </div>
             </div>
             </div>
@@ -102,7 +74,7 @@ export function Hero() {
             <div className="stack-grid">
               {stack.map((tech) => (
                 <div key={tech.name} className="stack-icon" title={tech.name}>
-                  <img src={tech.icon} alt={tech.name} />
+                  <img src={tech.icon} alt="" />
                   <span className="stack-label">{tech.name}</span>
                 </div>
               ))}

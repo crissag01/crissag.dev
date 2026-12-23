@@ -7,8 +7,13 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     return res.status(405).json({ success: false, error: 'Método no permitido' })
   }
 
-  if (!requireAdmin(req, res)) return
+  if (!(await requireAdmin(req, res))) return
 
-  const pending = await getPendingComments()
-  res.json({ success: true, comments: pending })
+  try {
+    const pending = await getPendingComments()
+    res.json({ success: true, comments: pending })
+  } catch (error) {
+    console.error('Admin comments error:', error)
+    res.status(500).json({ success: false, error: 'Error al procesar la solicitud' })
+  }
 }

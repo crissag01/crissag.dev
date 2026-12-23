@@ -35,9 +35,15 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       })
     }
 
-    const sanitizedName = sanitizeInput(name)
-    const sanitizedEmail = sanitizeInput(email)
-    const sanitizedMessage = sanitizeInput(message)
+    // The name goes into the subject line, so it must stay on one line.
+    const sanitizedName = sanitizeInput(name, 100).replace(/[\r\n]+/g, ' ')
+    const sanitizedEmail = sanitizeInput(email, 254)
+    // Same limit the form shows to the visitor.
+    const sanitizedMessage = sanitizeInput(message, 5000)
+
+    if (!sanitizedName || !sanitizedMessage) {
+      return res.status(400).json({ success: false, error: 'Faltan campos requeridos' })
+    }
 
     if (!EMAIL_REGEX.test(sanitizedEmail)) {
       return res.status(400).json({

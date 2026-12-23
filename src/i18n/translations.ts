@@ -23,12 +23,11 @@ export const translations = {
     location: { en: '📍 Monterrey, Nuevo León, Mexico', es: '📍 Monterrey, Nuevo León, México' },
     contactCta: { en: 'Tell me about your process', es: 'Cuéntame tu proceso' },
     projectsCta: { en: 'View Projects', es: 'Ver Proyectos' },
-    freelancerCta: { en: 'Freelancer.com Profile', es: 'Ver experiencia' },
-    stackHeading: { en: 'What I Deliver', es: 'Lo que Entrego' }
+    stackHeading: { en: 'What I Build With', es: 'Con qué construyo' }
   } satisfies Record<string, Localized>,
 
   about: {
-    heading: { en: 'What Working With Me Looks Like', es: 'Sobre mí' },
+    heading: { en: 'About me', es: 'Sobre mí' },
     paragraph1: {
       en: "I'm an Automation Developer focused on solving real business problems. I don't just write scripts — I build complete systems that run in production. With Python, n8n, APIs, and modern tooling, I create scalable automations that tie multiple services together.",
       es: 'Soy Automation Developer especializado en resolver problemas reales de negocio. No solo creo scripts, sino sistemas completos que funcionan en producción. Con Python, n8n, APIs y herramientas modernas, construyo automatizaciones escalables que integran múltiples servicios.'
@@ -125,7 +124,7 @@ export const translations = {
       en: 'Tell me what you do by hand today and I\'ll tell you whether it can be automated and roughly what it would take.',
       es: 'Cuéntame qué haces a mano hoy y te digo si se puede automatizar y qué implicaría.'
     },
-    button: { en: 'Request a free assessment', es: 'Cuéntame tu flujo' },
+    button: { en: 'Tell me about your process', es: 'Cuéntame tu proceso' },
     whatsapp: { en: 'Chat on WhatsApp', es: 'Escríbeme por WhatsApp' }
   } satisfies Record<string, Localized>,
 
@@ -213,10 +212,13 @@ export const translations = {
 
   contactSection: {
     heading: { en: "Let's Connect", es: 'Conectemos' },
-    whatsapp: { en: 'Prefer WhatsApp? Message me directly →', es: '¿Prefieres WhatsApp? Escríbeme directo →' }
+    whatsapp: { en: 'Prefer WhatsApp? Message me directly →', es: '¿Prefieres WhatsApp? Escríbeme directo →' },
+    privacy: { en: 'How I handle your data (privacy notice, in Spanish)', es: 'Cómo uso tus datos: aviso de privacidad' }
   } satisfies Record<string, Localized>,
 
   footer: {
-    rights: { en: 'All rights reserved.', es: 'Todos los derechos reservados.' }
+    rights: { en: 'All rights reserved.', es: 'Todos los derechos reservados.' },
+    profiles: { en: 'Profiles and privacy', es: 'Perfiles y privacidad' },
+    privacy: { en: 'Privacy', es: 'Privacidad' }
   } satisfies Record<string, Localized>
 }

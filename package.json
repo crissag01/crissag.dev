@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vercel dev",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
     "gen:og": "node scripts/generate-og-image.mjs"
@@ -14,7 +14,8 @@
     "@fontsource-variable/bricolage-grotesque": "^5.3.2",
     "@fontsource-variable/instrument-sans": "^5.3.1",
     "@supabase/supabase-js": "^2.117.3",
-    "nodemailer": "^6.9.7",
+    "nodemailer": "^11.1.0",
+    "posthog-js": "^1.467.9",
     "react": "^19.2.6",
     "react-dom": "^19.2.6"
   },

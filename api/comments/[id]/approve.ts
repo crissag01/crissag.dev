@@ -7,12 +7,17 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     return res.status(405).json({ success: false, error: 'Método no permitido' })
   }
 
-  if (!requireAdmin(req, res)) return
+  if (!(await requireAdmin(req, res))) return
 
-  const { id } = req.query
-  const comment = await approveComment(String(id))
-  if (!comment) {
-    return res.status(404).json({ success: false, error: 'Comentario no encontrado' })
+  try {
+    const { id } = req.query
+    const comment = await approveComment(String(id))
+    if (!comment) {
+      return res.status(404).json({ success: false, error: 'Comentario no encontrado' })
+    }
+    res.json({ success: true, comment })
+  } catch (error) {
+    console.error('Admin comments error:', error)
+    res.status(500).json({ success: false, error: 'Error al procesar la solicitud' })
   }
-  res.json({ success: true, comment })
 }

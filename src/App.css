@@ -116,3 +116,22 @@ footer {
 #cta-band a {
   margin: 0.3rem;
 }
+
+.privacy-note {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.85rem;
+}
+
+.privacy-note a,
+.footer-links a {
+  color: var(--accent);
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.25rem;
+  margin-bottom: 0.75rem;
+}

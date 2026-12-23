@@ -10,17 +10,7 @@ interface LanguageContextValue {
 
 const LanguageContext = createContext<LanguageContextValue | null>(null)
 
-const STORAGE_KEY = 'crissag-dev-language'
-
-function readStoredLanguage(): Language {
-  try {
-    const stored = localStorage.getItem(STORAGE_KEY)
-    if (stored === 'es' || stored === 'en') return stored
-  } catch {
-    // ignore storage failures
-  }
-  return navigator.language?.toLowerCase().startsWith('es') ? 'es' : 'en'
-}
+const pathFor = (language: Language) => (language === 'en' ? '/en/' : '/')
 
 function resolvePath(path: string): unknown {
   return path.split('.').reduce<unknown>((node, key) => {
@@ -31,19 +21,17 @@ function resolvePath(path: string): unknown {
   }, translations)
 }
 
-export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [language, setLanguageState] = useState<Language>(readStoredLanguage)
+export function LanguageProvider({ children, initialLanguage }: { children: ReactNode; initialLanguage: Language }) {
+  const [language, setLanguageState] = useState<Language>(initialLanguage)
 
   useEffect(() => {
     document.documentElement.lang = language
-    try {
-      localStorage.setItem(STORAGE_KEY, language)
-    } catch {
-      // ignore storage failures (private browsing, quota, etc.)
-    }
   }, [language])
 
-  const setLanguage = (lang: Language) => setLanguageState(lang)
+  const setLanguage = (lang: Language) => {
+    setLanguageState(lang)
+    window.history.replaceState(null, '', pathFor(lang) + window.location.hash)
+  }
 
   const t = (path: string): string => {
     const node = resolvePath(path)
@@ -78,3 +66,5 @@ export function useLanguage(): LanguageContextValue {
   }
   return context
 }
+
+export type { Language }

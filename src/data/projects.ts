@@ -24,7 +24,7 @@ export const projects: Project[] = [
   {
     id: 3,
     tier: 'client',
-    image: '/projects/Openclaw-banner.png',
+    image: '/projects/Openclaw-banner.webp',
     technologies: ['React', 'TypeScript', 'API Rest', 'Base de Datos'],
     translations: {
       en: {
@@ -69,7 +69,7 @@ export const projects: Project[] = [
   {
     id: 1,
     tier: 'client',
-    image: '/projects/Assist-Card-Automation.png',
+    image: '/projects/Assist-Card-Automation.webp',
     technologies: ['n8n', 'REST API', 'JavaScript', 'Webhooks', 'OAuth2'],
     repoUrl: 'https://github.com/crissag01/crissag.dev/tree/Proyectos/Proyectos/Flujos%20n8n',
     translations: {

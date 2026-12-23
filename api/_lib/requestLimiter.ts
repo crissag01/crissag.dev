@@ -18,8 +18,28 @@ function getClientIp(req: VercelRequest): string {
  * config, keyed by IP only — not per-route).
  */
 export async function checkRateLimit(req: VercelRequest): Promise<boolean> {
+  // Fail open: if the database is unreachable, the contact form must keep
+  // working. Turnstile still filters automated submissions.
+  try {
+    return await countAndRecord(getClientIp(req))
+  } catch (error) {
+    console.error('Rate limit unavailable:', error)
+    return true
+  }
+}
+
+/** Slows down guessing of the admin token. Only failed attempts are counted. */
+export async function allowFailedAdminAttempt(req: VercelRequest): Promise<boolean> {
+  try {
+    return await countAndRecord(`admin:${getClientIp(req)}`)
+  } catch (error) {
+    console.error('Rate limit unavailable:', error)
+    return true
+  }
+}
+
+async function countAndRecord(ip: string): Promise<boolean> {
   const supabase = getSupabase()
-  const ip = getClientIp(req)
   const windowStart = new Date(Date.now() - WINDOW_MINUTES * 60 * 1000).toISOString()
 
   const { count, error: countError } = await supabase

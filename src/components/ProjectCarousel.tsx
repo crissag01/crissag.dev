@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { ProjectModal } from './ProjectModal';
 import type { Project } from '../data/projects';
 import { useLanguage } from '../i18n/LanguageContext';
+import { track } from '../analytics';
 import './ProjectCarousel.css';
 
 interface ProjectCarouselProps {
@@ -59,7 +60,10 @@ export function ProjectCarousel({ projects, headingKey, introKey, sectionId }: P
                       </div>
                       <button
                         className="project-link"
-                        onClick={() => setSelectedProject(project)}
+                        onClick={() => {
+                          track('project_opened', { project_id: project.id })
+                          setSelectedProject(project)
+                        }}
                       >
                         {t('projects.viewDetails')}
                       </button>

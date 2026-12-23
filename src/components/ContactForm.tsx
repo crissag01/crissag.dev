@@ -1,5 +1,6 @@
 import { useState, useRef } from 'react'
 import { Toast } from './Toast'
+import { track } from '../analytics'
 import { useLanguage } from '../i18n/LanguageContext'
 import { useTurnstile } from '../hooks/useTurnstile'
 import './ContactForm.css'
@@ -122,6 +123,7 @@ export function ContactForm() {
       const data = await response.json()
 
       if (data.success) {
+        track('contact_submitted')
         setToast({
           message: t('contactForm.successToast'),
           type: 'success'
@@ -129,12 +131,14 @@ export function ContactForm() {
         setFormData({ name: '', email: '', message: '' })
         resetTurnstile()
       } else {
+        track('contact_failed', { status: response.status })
         setToast({
           message: data.error || t('contactForm.genericError'),
           type: 'error'
         })
       }
     } catch {
+      track('contact_failed', { status: 0 })
       setToast({
         message: t('contactForm.connectionError'),
         type: 'error'
