@@ -1,0 +1,81 @@
+/* One 6s cycle: a pulse travels from OpenClaw to the stack */
+.flow-banner {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.flow-bg { fill: var(--bg); }
+.flow-dot { fill: #22345a; }
+
+.flow-wire,
+.flow-pulse {
+  fill: none;
+  stroke: var(--signal);
+  stroke-linecap: round;
+}
+
+.flow-wire {
+  stroke-width: 3;
+  opacity: 0.4;
+}
+
+.flow-pulse {
+  stroke-width: 6;
+  stroke-dasharray: 35 200;
+  stroke-dashoffset: 35; /* parked out of sight */
+  animation: flow-travel 6s linear infinite;
+}
+
+.flow-node {
+  fill: #15213c;
+  stroke: #33497a;
+  stroke-width: 1.5;
+  animation: flow-arrive 6s ease-out infinite;
+}
+
+.flow-port {
+  fill: var(--bg);
+  stroke: var(--signal);
+  stroke-width: 3;
+}
+
+.flow-label,
+.flow-title,
+.flow-subtitle {
+  text-anchor: middle;
+}
+
+.flow-label {
+  font: 500 18px var(--sans);
+  fill: var(--text);
+}
+
+.flow-label-strong {
+  fill: var(--text-h);
+}
+
+.flow-title {
+  font: 700 60px var(--heading);
+  letter-spacing: -0.02em;
+  fill: var(--text-h);
+}
+
+.flow-subtitle {
+  font: 500 26px var(--sans);
+  fill: var(--accent);
+}
+
+.flow-subtitle-muted {
+  fill: var(--text);
+}
+
+@keyframes flow-travel {
+  0% { stroke-dashoffset: 35; }
+  16.7%, 100% { stroke-dashoffset: -100; }
+}
+
+@keyframes flow-arrive {
+  0% { stroke: var(--signal); stroke-width: 4; }
+  18%, 100% { stroke-width: 1.5; }
+}

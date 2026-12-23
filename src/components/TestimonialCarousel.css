@@ -4,17 +4,15 @@
   padding: 4rem 2rem;
   background: transparent;
   backdrop-filter: blur(2px);
-  border-bottom: 1px solid rgba(167, 139, 250, 0.2);
+  border-bottom: 1px solid rgba(122, 178, 255, 0.2);
 }
 
 #testimonials h2 {
   font-size: 2.2rem;
   margin-bottom: 3rem;
   text-align: center;
-  background: linear-gradient(135deg, #a78bfa 0%, #c4b5fd 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  background: none;
+  color: var(--text-h);
   font-weight: 700;
 }
 
@@ -76,7 +74,7 @@
   flex-shrink: 0;
   width: 320px;
   background: rgba(30, 20, 50, 0.4);
-  border: 2px solid rgba(167, 139, 250, 0.3);
+  border: 2px solid rgba(122, 178, 255, 0.3);
   border-radius: 12px;
   padding: 2rem;
   transition: all 0.3s ease;
@@ -86,9 +84,9 @@
 }
 
 .testimonial-card-ribbon:hover {
-  border-color: #a78bfa;
-  background: rgba(124, 58, 237, 0.15);
-  box-shadow: 0 0 30px rgba(167, 139, 250, 0.3);
+  border-color: var(--accent);
+  background: rgba(63, 126, 232, 0.15);
+  box-shadow: 0 0 30px rgba(122, 178, 255, 0.3);
   transform: translateY(-4px);
 }
 
@@ -112,7 +110,7 @@
 
 .project-name {
   font-size: 0.8rem;
-  color: #a78bfa;
+  color: var(--accent);
   margin: 0.2rem 0 0.5rem 0;
   font-weight: 500;
   font-style: italic;
@@ -124,7 +122,7 @@
 
 .testimonial-content {
   font-size: 0.95rem;
-  color: #c0c0d0;
+  color: var(--text);
   line-height: 1.6;
   margin: 0;
   font-style: italic;

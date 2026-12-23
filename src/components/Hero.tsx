@@ -1,4 +1,5 @@
 import { useLanguage } from '../i18n/LanguageContext'
+import { FlowBanner } from './FlowBanner'
 import './Hero.css'
 
 const FREELANCER_PROFILE_URL = 'https://www.freelancer.mx/u/crisAgdev?frm=crisAgdev&sb=t'
@@ -51,7 +52,7 @@ export function Hero() {
           <div className="profile-card">
             {/* Banner de Portada */}
             <div className="profile-banner">
-              <img src="/Banner-photo.jpg" alt="Banner Cristofer Aguilar" />
+              <FlowBanner />
             </div>
 
             {/* Contenedor Foto + Info */}

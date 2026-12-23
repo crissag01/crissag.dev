@@ -2,8 +2,8 @@
   max-width: 600px;
   margin: 2rem auto;
   padding: 2rem;
-  background: rgba(124, 58, 237, 0.08);
-  border: 2px solid rgba(167, 139, 250, 0.2);
+  background: rgba(63, 126, 232, 0.08);
+  border: 2px solid rgba(122, 178, 255, 0.2);
   border-radius: 12px;
   display: flex;
   flex-direction: column;
@@ -12,10 +12,8 @@
 
 .comment-form h3 {
   font-size: 1.3rem;
-  background: linear-gradient(135deg, #a78bfa 0%, #c4b5fd 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  background: none;
+  color: var(--text-h);
   margin: 0;
 }
 
@@ -51,7 +49,7 @@
   width: 100%;
   padding: 0.7rem 0.9rem;
   background: rgba(20, 20, 30, 0.6);
-  border: 2px solid rgba(167, 139, 250, 0.2);
+  border: 2px solid rgba(122, 178, 255, 0.2);
   border-radius: 6px;
   color: #ffffff;
   font-family: inherit;
@@ -68,9 +66,9 @@
 .form-group textarea:focus,
 .form-group select:focus {
   outline: none;
-  border-color: #a78bfa;
-  background: rgba(124, 58, 237, 0.15);
-  box-shadow: 0 0 15px rgba(167, 139, 250, 0.2);
+  border-color: var(--accent);
+  background: rgba(63, 126, 232, 0.15);
+  box-shadow: 0 0 15px rgba(122, 178, 255, 0.2);
 }
 
 .form-group input[aria-invalid="true"],
@@ -157,7 +155,7 @@
 
 .submit-btn {
   padding: 0.8rem 1.5rem;
-  background: linear-gradient(135deg, #7c3aed 0%, #a78bfa 100%);
+  background: var(--accent-strong);
   color: #ffffff;
   border: 2px solid transparent;
   border-radius: 8px;
@@ -173,8 +171,8 @@
 
 .submit-btn:hover:not(:disabled) {
   transform: translateY(-2px);
-  box-shadow: 0 8px 25px rgba(167, 139, 250, 0.3);
-  border-color: #c4b5fd;
+  box-shadow: 0 8px 25px rgba(122, 178, 255, 0.3);
+  border-color: var(--accent);
 }
 
 .submit-btn:disabled {
@@ -233,7 +231,7 @@
   width: 100%;
   padding: 0.7rem 0.9rem;
   background: rgba(20, 20, 30, 0.6);
-  border: 2px solid rgba(167, 139, 250, 0.2);
+  border: 2px solid rgba(122, 178, 255, 0.2);
   border-radius: 6px;
   color: #ffffff;
   font-family: inherit;

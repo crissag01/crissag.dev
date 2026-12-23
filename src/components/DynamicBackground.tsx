@@ -15,6 +15,7 @@ export function DynamicBackground() {
     canvas.height = window.innerHeight;
 
     let time = 0;
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     interface Particle {
       x: number;
@@ -44,13 +45,12 @@ export function DynamicBackground() {
 
     const animate = (currentTime: number) => {
       if (currentTime - lastFrameTime < frameDuration) {
-        requestAnimationFrame(animate);
+        frameId = requestAnimationFrame(animate);
         return;
       }
       lastFrameTime = currentTime;
 
-      ctx.fillStyle = 'rgba(5, 10, 20, 0.08)';
-      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
 
       const connectionDistSq = connectionDistance * connectionDistance;
 
@@ -69,15 +69,15 @@ export function DynamicBackground() {
         p.x = Math.max(0, Math.min(canvas.width, p.x));
         p.y = Math.max(0, Math.min(canvas.height, p.y));
 
-        // Draw particle with green color (no glow for performance)
+        // Draw particle in the signal color (no glow for performance)
         const pulse = Math.sin(time * 0.01 + i) * 0.3 + 0.7;
-        ctx.fillStyle = `rgba(34, 197, 94, ${0.6 * pulse})`;
+        ctx.fillStyle = `rgba(74, 222, 154, ${0.45 * pulse})`;
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
         ctx.fill();
       }
 
-      // Draw connections with green (optimized with squared distance)
+      // Draw connections (optimized with squared distance)
       for (let i = 0; i < particles.length; i++) {
         for (let j = i + 1; j < particles.length; j++) {
           const dx = particles[i].x - particles[j].x;
@@ -86,8 +86,8 @@ export function DynamicBackground() {
 
           if (distanceSq < connectionDistSq) {
             const distance = Math.sqrt(distanceSq);
-            const alpha = (1 - distance / connectionDistance) * 0.3;
-            ctx.strokeStyle = `rgba(34, 197, 94, ${alpha})`;
+            const alpha = (1 - distance / connectionDistance) * 0.22;
+            ctx.strokeStyle = `rgba(122, 178, 255, ${alpha})`;
             ctx.lineWidth = 1;
             ctx.beginPath();
             ctx.moveTo(particles[i].x, particles[i].y);
@@ -98,19 +98,22 @@ export function DynamicBackground() {
       }
 
       time += 1;
-      requestAnimationFrame(animate);
+      // Draw a single static frame for people who prefer reduced motion
+      if (!reduceMotion) frameId = requestAnimationFrame(animate);
     };
 
-    requestAnimationFrame(animate);
+    let frameId = requestAnimationFrame(animate);
 
     const handleResize = () => {
       canvas.width = window.innerWidth;
       canvas.height = window.innerHeight;
+      if (reduceMotion) frameId = requestAnimationFrame(animate);
     };
 
     window.addEventListener('resize', handleResize);
 
     return () => {
+      cancelAnimationFrame(frameId);
       window.removeEventListener('resize', handleResize);
     };
   }, []);
