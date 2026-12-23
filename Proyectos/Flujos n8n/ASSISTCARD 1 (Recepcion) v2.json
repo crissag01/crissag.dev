@@ -15,7 +15,7 @@
           "value": "REDACTED_FILE_ID",
           "mode": "list",
           "cachedResultName": "2026-2027 Rotary Insurance",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1lKeyYtoeXfL-s6h-JQ6c5BVnPqBpdQWnWL5QdPrvhT8/edit?usp=drivesdk"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
@@ -142,10 +142,10 @@
     },
     {
       "parameters": {
-        "fromEmail": "=\"RYE Insurance\" <info@ryeinsurance.com>",
+        "fromEmail": "=\"RYE Insurance\" <correo@example.com>",
         "toEmail": "={{ $('Ordenar').item.json.Email }}",
         "subject": "RYE INSURANCE INFORMATION",
-        "html": "=<div style=\"font-family: Arial, Helvetica, sans-serif; font-size:14px; color:#222; line-height:1.6;\">\n<p>Dear {{ $('Ordenar').item.json['First name'] }} ,</p>\n<p>\nPlease find attached your price quotation and the Terms and Conditions. If everything is correct and you have no changes to make, kindly confirm the information by responding to the email authorizing the generation of the payment link to complete your purchase and proceed with the policy issuance. Please note, once the link is generated, it will be valid for 3 days.\n</p>\n<p>\nShould you have any questions or require further assistance, please do not hesitate to contact me directly. You can reach me via WhatsApp at \n<a href=\"https://wa.me/528132557200\" style=\"color:#1a73e8;\">https://wa.me/528132557200</a>\n</p>\n<p>\nOur business hours are Monday to Friday, from 9:00 am to 6:00 pm (Mexico time), and we are closed on Saturdays and Sundays.\n</p>\n<br>\n\n<a href=\"mailto:info@ryeinsurance.com?subject=Quote%20Confirmation&body=Confirm%20Quote%20ID: {{ $('Ordenar').item.json['Passport number'] }}\n, and Dates: {{ $('Ordenar').item.json['Start date'] }}, {{ $('Ordenar').item.json['End date'] }}\n\" \nstyle=\"background-color:#e53935;color:#ffffff;padding:12px 20px;text-decoration:none;border-radius:6px;display:inline-block;font-weight:bold;\">\nConfirm your quote here\n</a>\n\n<p>Best Regards</p>\n<p>Carolina Mendoza</p>\n<!-- FIRMA -->\n<div style=\"margin-top:15px;\">\n  <img src=\"data:image/png;base64,{{ $json.World }}\" \n       width=\"500\" \n       height=\"150\"\n       style=\"display:block; max-width:100%;\">\n</div>",
+        "html": "=<div style=\"font-family: Arial, Helvetica, sans-serif; font-size:14px; color:#222; line-height:1.6;\">\n<p>Dear {{ $('Ordenar').item.json['First name'] }} ,</p>\n<p>\nPlease find attached your price quotation and the Terms and Conditions. If everything is correct and you have no changes to make, kindly confirm the information by responding to the email authorizing the generation of the payment link to complete your purchase and proceed with the policy issuance. Please note, once the link is generated, it will be valid for 3 days.\n</p>\n<p>\nShould you have any questions or require further assistance, please do not hesitate to contact me directly. You can reach me via WhatsApp at \n<a href=\"https://wa.me/0000000000\" style=\"color:#1a73e8;\">https://wa.me/0000000000</a>\n</p>\n<p>\nOur business hours are Monday to Friday, from 9:00 am to 6:00 pm (Mexico time), and we are closed on Saturdays and Sundays.\n</p>\n<br>\n\n<a href=\"mailto:correo@example.com?subject=Quote%20Confirmation&body=Confirm%20Quote%20ID: {{ $('Ordenar').item.json['Passport number'] }}\n, and Dates: {{ $('Ordenar').item.json['Start date'] }}, {{ $('Ordenar').item.json['End date'] }}\n\" \nstyle=\"background-color:#e53935;color:#ffffff;padding:12px 20px;text-decoration:none;border-radius:6px;display:inline-block;font-weight:bold;\">\nConfirm your quote here\n</a>\n\n<p>Best Regards</p>\n<p>Carolina Mendoza</p>\n<!-- FIRMA -->\n<div style=\"margin-top:15px;\">\n  <img src=\"data:image/png;base64,{{ $json.World }}\" \n       width=\"500\" \n       height=\"150\"\n       style=\"display:block; max-width:100%;\">\n</div>",
         "options": {
           "appendAttribution": false,
           "attachments": "data, data1"
@@ -598,14 +598,14 @@
           "value": "REDACTED_FILE_ID",
           "mode": "list",
           "cachedResultName": "2026-2027 Rotary Insurance",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1lKeyYtoeXfL-s6h-JQ6c5BVnPqBpdQWnWL5QdPrvhT8/edit?usp=drivesdk"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
           "value": 9590690,
           "mode": "list",
           "cachedResultName": "Respuestas de formulario 2",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1lKeyYtoeXfL-s6h-JQ6c5BVnPqBpdQWnWL5QdPrvhT8/edit#gid=9590690"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit#gid=9590690"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -885,14 +885,14 @@
           "value": "REDACTED_FILE_ID",
           "mode": "list",
           "cachedResultName": "2026-2027 Rotary Insurance",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1lKeyYtoeXfL-s6h-JQ6c5BVnPqBpdQWnWL5QdPrvhT8/edit?usp=drivesdk"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
           "value": 9590690,
           "mode": "list",
           "cachedResultName": "Cotizaciones 2026-2027",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1lKeyYtoeXfL-s6h-JQ6c5BVnPqBpdQWnWL5QdPrvhT8/edit#gid=9590690"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit#gid=9590690"
         },
         "filtersUI": {
           "values": [
@@ -927,14 +927,14 @@
           "value": "REDACTED_FILE_ID",
           "mode": "list",
           "cachedResultName": "2026-2027 Rotary Insurance",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1lKeyYtoeXfL-s6h-JQ6c5BVnPqBpdQWnWL5QdPrvhT8/edit?usp=drivesdk"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
           "value": 9590690,
           "mode": "list",
           "cachedResultName": "Cotizaciones 2026-2027",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1lKeyYtoeXfL-s6h-JQ6c5BVnPqBpdQWnWL5QdPrvhT8/edit#gid=9590690"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit#gid=9590690"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -1179,7 +1179,7 @@
     },
     {
       "parameters": {
-        "fromEmail": "info@ryeinsurance.com",
+        "fromEmail": "correo@example.com",
         "toEmail": "={{ $json.Email }}",
         "subject": "={{ $json[\"Asunto correo de aviso\"] }}",
         "emailFormat": "text",
@@ -1206,8 +1206,8 @@
     },
     {
       "parameters": {
-        "fromEmail": "info@ryeinsurance.com",
-        "toEmail": "=info@ryeinsurance.com",
+        "fromEmail": "correo@example.com",
+        "toEmail": "=correo@example.com",
         "subject": "=ðŸŸ¡ CotizaciÃ³n Manual Requerida â€” {{ $json.nombre }} ({{ $json.Dias }} dÃ­as)",
         "emailFormat": "text",
         "text": "=Se recibiÃ³ una solicitud que requiere cotizaciÃ³n manual.\n\nDatos del cliente:\n- Nombre: {{ $json.nombre }}\n- Correo: {{ $json.correo }}\n- DÃ­as solicitados: {{ $json.Dias }}\n- Fecha inicio: {{ $json.fecha_inicio }}\n- Fecha fin: {{ $json.fecha_fin }}\n- Destino: {{ $json.destino }}\n\nEstado actualizado a: Cotizacion manual\n\nPor favor generar la cotizaciÃ³n y contactar al cliente a la brevedad.\n\nEste mensaje fue generado automÃ¡ticamente.",
@@ -1347,7 +1347,7 @@
             {
               "id": "f05ff061-93ca-423c-b42b-e5eeea1a40b7",
               "name": "Mensaje_cliente",
-              "value": "=Dear {{ $json['First name'] }} {{ $json['Last name'] }},\n\nThank you for your interest in our travel insurance.\n\nWe noticed that the quotation request submitted exceeds the maximum allowed period of 365 days. In order to provide you with an accurate quotation, we kindly ask you to submit a new request with the correct travel duration.\n\nPlease complete a new application through the following link:\nhttps://ryeinsurance.com\n\nOnce we receive the updated information, we will be happy to assist you with a proper quotation.\n\nIf you have any questions, feel free to reach out.",
+              "value": "=Dear {{ $json['First name'] }} {{ $json['Last name'] }},\n\nThank you for your interest in our travel insurance.\n\nWe noticed that the quotation request submitted exceeds the maximum allowed period of 365 days. In order to provide you with an accurate quotation, we kindly ask you to submit a new request with the correct travel duration.\n\nPlease complete a new application through the following link:\nhttps://empresa-ejemplo.com\n\nOnce we receive the updated information, we will be happy to assist you with a proper quotation.\n\nIf you have any questions, feel free to reach out.",
               "type": "string"
             },
             {
@@ -1407,7 +1407,7 @@
     },
     {
       "parameters": {
-        "fromEmail": "info@ryeinsurance.com",
+        "fromEmail": "correo@example.com",
         "toEmail": "={{ $json.Email }}",
         "subject": "={{ $json[\"Asunto correo de aviso\"] }}",
         "emailFormat": "text",
@@ -1439,14 +1439,14 @@
           "value": "REDACTED_FILE_ID",
           "mode": "list",
           "cachedResultName": "2026-2027 Rotary Insurance",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1lKeyYtoeXfL-s6h-JQ6c5BVnPqBpdQWnWL5QdPrvhT8/edit?usp=drivesdk"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
           "value": 9590690,
           "mode": "list",
           "cachedResultName": "Cotizaciones 2026-2027",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1lKeyYtoeXfL-s6h-JQ6c5BVnPqBpdQWnWL5QdPrvhT8/edit#gid=9590690"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit#gid=9590690"
         },
         "filtersUI": {
           "values": [
@@ -1481,14 +1481,14 @@
           "value": "REDACTED_FILE_ID",
           "mode": "list",
           "cachedResultName": "2026-2027 Rotary Insurance",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1lKeyYtoeXfL-s6h-JQ6c5BVnPqBpdQWnWL5QdPrvhT8/edit?usp=drivesdk"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
           "value": 9590690,
           "mode": "list",
           "cachedResultName": "Cotizaciones 2026-2027",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1lKeyYtoeXfL-s6h-JQ6c5BVnPqBpdQWnWL5QdPrvhT8/edit#gid=9590690"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit#gid=9590690"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -1743,8 +1743,8 @@
     },
     {
       "parameters": {
-        "fromEmail": "info@ryeinsurance.com",
-        "toEmail": "=info@ryeinsurance.com",
+        "fromEmail": "correo@example.com",
+        "toEmail": "=correo@example.com",
         "subject": "=ðŸ”´ Solicitud InvÃ¡lida â€” {{ $('Preparar aviso1').item.json['Nombre del cliente'] }} â€” excede lÃ­mite)",
         "emailFormat": "text",
         "text": "={{ $('Preparar aviso1').item.json['Mensaje (Correo interno)'] }}",
@@ -1770,8 +1770,8 @@
     },
     {
       "parameters": {
-        "fromEmail": "info@ryeinsurance.com",
-        "toEmail": "info@ryeinsurance.com",
+        "fromEmail": "correo@example.com",
+        "toEmail": "correo@example.com",
         "subject": "=ðŸŸ¢ CotizaciÃ³n Enviada â€” {{ $('Ordenar').item.json['First name'] }} {{ $('Ordenar').item.json['Middle name '] }}  {{ $('Ordenar').item.json['Last name'] }}  dÃ­as) {{ $('Ordenar').item.json.Dias }}",
         "emailFormat": "text",
         "text": "=\nSe procesÃ³ automÃ¡ticamente una cotizaciÃ³n de estancia prolongada.\n\n\nDatos del cliente:\n- Nombre: {{ $('Agrupar').item.json['First name'] }}\n- Correo: {{ $('Agrupar').item.json['Email'] }}\n- DÃ­as solicitados: {{ $('Agrupar').item.json['Dias'] }}\n- Fecha inicio: {{ $('Agrupar').item.json['Start date'] }}\n- Fecha fin: {{ $('Agrupar').item.json['End date'] }}\n- Distrito: {{ $('Agrupar').item.json['Host District'] }}\nLa cotizaciÃ³n fue enviada al cliente y el estado estÃ¡ actualizado en el sistema.\n\nSe recomienda dar seguimiento dado el valor de la pÃ³liza.\n\nEste mensaje fue generado automÃ¡ticamente.",
@@ -1848,7 +1848,7 @@
             {
               "id": "f05ff061-93ca-423c-b42b-e5eeea1a40b7",
               "name": "Mensaje_cliente",
-              "value": "=Dear {{ $json['First name'] }} {{ $json['Last name'] }},\n\nThank you for your interest in our travel insurance.\n\nWe noticed that the quotation request submitted exceeds the maximum allowed period of 365 days. In order to provide you with an accurate quotation, we kindly ask you to submit a new request with the correct travel duration.\n\nPlease complete a new application through the following link:\nhttps://ryeinsurance.com\n\nOnce we receive the updated information, we will be happy to assist you with a proper quotation.\n\nIf you have any questions, feel free to reach out.",
+              "value": "=Dear {{ $json['First name'] }} {{ $json['Last name'] }},\n\nThank you for your interest in our travel insurance.\n\nWe noticed that the quotation request submitted exceeds the maximum allowed period of 365 days. In order to provide you with an accurate quotation, we kindly ask you to submit a new request with the correct travel duration.\n\nPlease complete a new application through the following link:\nhttps://empresa-ejemplo.com\n\nOnce we receive the updated information, we will be happy to assist you with a proper quotation.\n\nIf you have any questions, feel free to reach out.",
               "type": "string"
             },
             {

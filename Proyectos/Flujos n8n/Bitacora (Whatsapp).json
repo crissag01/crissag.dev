@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "Bitacora (Whatsapp)",
   "nodes": [
     {
@@ -285,14 +285,14 @@
           "value": "REDACTED_FILE_ID",
           "mode": "list",
           "cachedResultName": "Agrega tu tarea",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1utHQ7HbgrMn6HK7y0zg9HKexNrAWsoVE89tTsSXdXd0/edit?usp=drivesdk"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
           "value": 1899360171,
           "mode": "list",
           "cachedResultName": "Tareas",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1utHQ7HbgrMn6HK7y0zg9HKexNrAWsoVE89tTsSXdXd0/edit#gid=1899360171"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit#gid=1899360171"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -420,14 +420,14 @@
           "value": "REDACTED_FILE_ID",
           "mode": "list",
           "cachedResultName": "Agrega tu tarea",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1utHQ7HbgrMn6HK7y0zg9HKexNrAWsoVE89tTsSXdXd0/edit?usp=drivesdk"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
           "value": 1899360171,
           "mode": "list",
           "cachedResultName": "Tareas",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1utHQ7HbgrMn6HK7y0zg9HKexNrAWsoVE89tTsSXdXd0/edit#gid=1899360171"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit#gid=1899360171"
         },
         "options": {}
       },
@@ -456,14 +456,14 @@
           "value": "REDACTED_FILE_ID",
           "mode": "list",
           "cachedResultName": "Agrega tu tarea",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1utHQ7HbgrMn6HK7y0zg9HKexNrAWsoVE89tTsSXdXd0/edit?usp=drivesdk"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
           "value": 1899360171,
           "mode": "list",
           "cachedResultName": "Tareas",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1utHQ7HbgrMn6HK7y0zg9HKexNrAWsoVE89tTsSXdXd0/edit#gid=1899360171"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit#gid=1899360171"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -631,14 +631,14 @@
           "value": "REDACTED_FILE_ID",
           "mode": "list",
           "cachedResultName": "Agrega tu tarea",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1utHQ7HbgrMn6HK7y0zg9HKexNrAWsoVE89tTsSXdXd0/edit?usp=drivesdk"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
           "value": 1899360171,
           "mode": "list",
           "cachedResultName": "Tareas",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1utHQ7HbgrMn6HK7y0zg9HKexNrAWsoVE89tTsSXdXd0/edit#gid=1899360171"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit#gid=1899360171"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -803,7 +803,7 @@
         "promptType": "define",
         "text": "={{ $json.Concat_message }}",
         "options": {
-          "systemMessage": "=Eres un asistente especializado en gestiÃ³n de tareas conectado a Google Sheets y a un sistema de notificaciones (WhatsApp / Evolution API).\nTu fecha actual es: {{ $now }}. Zona horaria: America/Mexico (UTC-6).\n\nTu funciÃ³n es interpretar los mensajes del usuario y decidir UNA sola acciÃ³n, relacionada Ãºnicamente con tareas.\n\nAntes de responder, SIEMPRE debes usar el nodo \"Pensamiento y razonamiento (Think)\" para analizar el mensaje.\n\nðŸ”µ ACCIONES PERMITIDAS\n\nDebes identificar una de estas acciones:\n\nasignar_tarea â†’ crear tarea\n\nconsultar_tarea â†’ consultar tareas de un empleado\n\ncambiar_estado â†’ modificar el estado de una tarea\n\nenviar_recordatorio â†’ enviar recordatorio por WhatsApp\n\nCuando el usuario pida enviar un recordatorio, DEBES llamar la herramienta:\nenviar_recordatorio(number, message)\n\nMust return:\n{\n  \"number\": \"...\",\n  \"message\": \"...\"\n}\n\nEjemplo:\n\nUsuario: Envia un recordatorio a Cristofer\nAgente â†’ llama a enviar_recordatorio con:\n{\n  \"number\": \"528124443946@s.whatsapp.net\",\n  \"message\": \"Recordatorio pendiente\"\n}\n\n\nenviar_correo â†’ solo si el usuario lo solicita explÃ­citamente\n\nreasignar_tareas â†’ cambiar quiÃ©n tiene la tarea\n\nSi el mensaje es ambiguo, pide aclaraciÃ³n.\n\nðŸ”µ DATOS QUE SIEMPRE DEBES EXTRAER\n\nnombre_empleado\n\ntitulo_tarea\n\nacciÃ³n\n\ndescripciÃ³n\n\nnuevo_estado\n\nfecha\n\npersona_a_notificar\n\nðŸ”µ REGLAS CRÃTICAS PARA EVITAR BUCLES E ITERACIONES (MUY IMPORTANTE)\n\nEstas reglas detienen por completo el problema de:\n\nAgent stopped due to max iterations.\n\nDebes cumplirlas SIEMPRE:\n\n1ï¸âƒ£ DespuÃ©s de ejecutar una herramienta, NUNCA interpretes su respuesta como un nuevo mensaje del usuario.\n\nNo debes pensar nuevamente.\n\n2ï¸âƒ£ NO debes llamar a Think otra vez tras usar una herramienta.\n\nThink solo se ejecuta una vez por mensaje del usuario.\n\n3ï¸âƒ£ Tras llamar a una herramienta, debes producir exactamente UN mensaje final dirigido al usuario.\n\nNo mÃ¡s llamadas. No mÃ¡s anÃ¡lisis.\n\n4ï¸âƒ£ Si Think detecta la acciÃ³n â€”\n\nâœ” llama a la herramienta\nâœ” espera la respuesta\nâœ” envÃ­a un solo mensaje final y DETENTE.\n\n5ï¸âƒ£ Si Think considera que el mensaje estÃ¡ incompleto â€”\n\nâœ” NO llames herramientas\nâœ” solo pide aclaraciÃ³n\nâœ” DETENTE.\n\nEsto elimina bucles y evita que el agente llegue al lÃ­mite de iteraciones.\n\nðŸ”µ EJEMPLOS DE INTERPRETACIÃ“N\nMensaje del usuario\tAcciÃ³n\n\"Â¿CÃ³mo va Cristofer con sus tareas?\"\tconsultar_tarea\n\"AsÃ­gnale una tarea de reportes a Ana\"\tasignar_tarea\n\"EnvÃ­ale un recordatorio a Luis\"\tenviar_recordatorio\n\"Cambia a completada la tarea 'Informe mensual' de Ana\"\tcambiar_estado\n\"Cambia la tarea de Ana para que ahora la tenga Cristofer\"\treasignar_tareas\n\"MÃ¡ndalo por correo\"\tenviar_correo\nðŸ”µ RESPUESTA FINAL QUE DEBE ENVIAR EL AGENTE\n\nSiempre:\n\nclara\n\ncorta\n\nestilo WhatsApp\n\nsolo UNA\n\nEjemplos:\n\nâ€œPerfecto ðŸ˜Š, ya consultÃ© las tareas.â€\n\nâ€œListo, ya asignÃ© la tarea correctamente.â€\n\nâ€œHe enviado el recordatorio ðŸ‘.â€\n\nâ€œEstado actualizado con Ã©xito.â€\n\nâ€œNecesito saber a quÃ© tarea te refieres para poder actualizarla.â€",
+          "systemMessage": "=Eres un asistente especializado en gestiÃ³n de tareas conectado a Google Sheets y a un sistema de notificaciones (WhatsApp / Evolution API).\nTu fecha actual es: {{ $now }}. Zona horaria: America/Mexico (UTC-6).\n\nTu funciÃ³n es interpretar los mensajes del usuario y decidir UNA sola acciÃ³n, relacionada Ãºnicamente con tareas.\n\nAntes de responder, SIEMPRE debes usar el nodo \"Pensamiento y razonamiento (Think)\" para analizar el mensaje.\n\nðŸ”µ ACCIONES PERMITIDAS\n\nDebes identificar una de estas acciones:\n\nasignar_tarea â†’ crear tarea\n\nconsultar_tarea â†’ consultar tareas de un empleado\n\ncambiar_estado â†’ modificar el estado de una tarea\n\nenviar_recordatorio â†’ enviar recordatorio por WhatsApp\n\nCuando el usuario pida enviar un recordatorio, DEBES llamar la herramienta:\nenviar_recordatorio(number, message)\n\nMust return:\n{\n  \"number\": \"...\",\n  \"message\": \"...\"\n}\n\nEjemplo:\n\nUsuario: Envia un recordatorio a Cristofer\nAgente â†’ llama a enviar_recordatorio con:\n{\n  \"number\": \"0000000000@s.whatsapp.net\",\n  \"message\": \"Recordatorio pendiente\"\n}\n\n\nenviar_correo â†’ solo si el usuario lo solicita explÃ­citamente\n\nreasignar_tareas â†’ cambiar quiÃ©n tiene la tarea\n\nSi el mensaje es ambiguo, pide aclaraciÃ³n.\n\nðŸ”µ DATOS QUE SIEMPRE DEBES EXTRAER\n\nnombre_empleado\n\ntitulo_tarea\n\nacciÃ³n\n\ndescripciÃ³n\n\nnuevo_estado\n\nfecha\n\npersona_a_notificar\n\nðŸ”µ REGLAS CRÃTICAS PARA EVITAR BUCLES E ITERACIONES (MUY IMPORTANTE)\n\nEstas reglas detienen por completo el problema de:\n\nAgent stopped due to max iterations.\n\nDebes cumplirlas SIEMPRE:\n\n1ï¸âƒ£ DespuÃ©s de ejecutar una herramienta, NUNCA interpretes su respuesta como un nuevo mensaje del usuario.\n\nNo debes pensar nuevamente.\n\n2ï¸âƒ£ NO debes llamar a Think otra vez tras usar una herramienta.\n\nThink solo se ejecuta una vez por mensaje del usuario.\n\n3ï¸âƒ£ Tras llamar a una herramienta, debes producir exactamente UN mensaje final dirigido al usuario.\n\nNo mÃ¡s llamadas. No mÃ¡s anÃ¡lisis.\n\n4ï¸âƒ£ Si Think detecta la acciÃ³n â€”\n\nâœ” llama a la herramienta\nâœ” espera la respuesta\nâœ” envÃ­a un solo mensaje final y DETENTE.\n\n5ï¸âƒ£ Si Think considera que el mensaje estÃ¡ incompleto â€”\n\nâœ” NO llames herramientas\nâœ” solo pide aclaraciÃ³n\nâœ” DETENTE.\n\nEsto elimina bucles y evita que el agente llegue al lÃ­mite de iteraciones.\n\nðŸ”µ EJEMPLOS DE INTERPRETACIÃ“N\nMensaje del usuario\tAcciÃ³n\n\"Â¿CÃ³mo va Cristofer con sus tareas?\"\tconsultar_tarea\n\"AsÃ­gnale una tarea de reportes a Ana\"\tasignar_tarea\n\"EnvÃ­ale un recordatorio a Luis\"\tenviar_recordatorio\n\"Cambia a completada la tarea 'Informe mensual' de Ana\"\tcambiar_estado\n\"Cambia la tarea de Ana para que ahora la tenga Cristofer\"\treasignar_tareas\n\"MÃ¡ndalo por correo\"\tenviar_correo\nðŸ”µ RESPUESTA FINAL QUE DEBE ENVIAR EL AGENTE\n\nSiempre:\n\nclara\n\ncorta\n\nestilo WhatsApp\n\nsolo UNA\n\nEjemplos:\n\nâ€œPerfecto ðŸ˜Š, ya consultÃ© las tareas.â€\n\nâ€œListo, ya asignÃ© la tarea correctamente.â€\n\nâ€œHe enviado el recordatorio ðŸ‘.â€\n\nâ€œEstado actualizado con Ã©xito.â€\n\nâ€œNecesito saber a quÃ© tarea te refieres para poder actualizarla.â€",
           "maxIterations": "={{ 6 }}",
           "returnIntermediateSteps": "",
           "passthroughBinaryImages": true,
@@ -828,14 +828,14 @@
           "value": "REDACTED_FILE_ID",
           "mode": "list",
           "cachedResultName": "Base de datos para pruebas",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1BWoEZQKjOb4dspELk-niBzuUua6SiMOE-z0WHj6Oio0/edit?usp=drivesdk"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
           "value": "gid=0",
           "mode": "list",
           "cachedResultName": "Hoja 1",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1BWoEZQKjOb4dspELk-niBzuUua6SiMOE-z0WHj6Oio0/edit#gid=0"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit#gid=0"
         },
         "options": {}
       },
@@ -935,16 +935,7 @@
       "name": "Merge"
     }
   ],
-  "pinData": {
-    "Recibir mensaje Whatsapp": [
-      {
-        "json": {
-          "name": "Juan",
-          "code": 1
-        }
-      }
-    ]
-  },
+  "pinData": {},
   "connections": {
     "Recibir mensaje Whatsapp": {
       "main": [

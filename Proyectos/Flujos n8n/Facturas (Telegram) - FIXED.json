@@ -493,14 +493,14 @@
           "value": "REDACTED_FILE_ID",
           "mode": "list",
           "cachedResultName": "TICKETS",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/119ep33CIDAwrXcm0SXhyBH20Ca--GFX3-KzzlxBd9Ps/edit?usp=drivesdk"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
           "value": "gid=0",
           "mode": "list",
           "cachedResultName": "Hoja 1",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/119ep33CIDAwrXcm0SXhyBH20Ca--GFX3-KzzlxBd9Ps/edit#gid=0"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit#gid=0"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -658,7 +658,7 @@
     {
       "parameters": {
         "chatId": "={{ $('Merge').item.json.message.chat.id }}",
-        "text": "=Los datos que hemos reconocido son los siguientes:\n\nNombre_Factura:{{ $json.Nombre_Factura }}\nFecha:{{ $json.Fecha }}\nCIF:{{ $json.CIF }}\nSubtotal:{{ $json.Subtotal }}\nIVA:{{ $json.IVA }}\nImporte_total:{{ $json['M\u00c3\u00a9todo de Pago'] }}\n\nLo hemos subido a la base de datos:\nhttps://docs.google.com/spreadsheets/d/119ep33CIDAwrXcm0SXhyBH20Ca--GFX3-KzzlxBd9Ps/edit?usp=sharing",
+        "text": "=Los datos que hemos reconocido son los siguientes:\n\nNombre_Factura:{{ $json.Nombre_Factura }}\nFecha:{{ $json.Fecha }}\nCIF:{{ $json.CIF }}\nSubtotal:{{ $json.Subtotal }}\nIVA:{{ $json.IVA }}\nImporte_total:{{ $json['M\u00c3\u00a9todo de Pago'] }}\n\nLo hemos subido a la base de datos:\nhttps://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit?usp=sharing",
         "additionalFields": {}
       },
       "type": "n8n-nodes-base.telegram",
