@@ -58,6 +58,66 @@ export const translations = {
     }
   } satisfies Record<string, Localized | LocalizedList>,
 
+  services: {
+    heading: { en: 'What I can automate for you', es: 'Qué puedo automatizar por ti' },
+    intro: {
+      en: 'These are the kinds of processes I have already built. If yours looks different, tell me about it anyway.',
+      es: 'Son los tipos de proceso que ya he construido. Si el tuyo es distinto, cuéntamelo igual.'
+    },
+    deliverableLabel: { en: 'You get:', es: 'Recibes:' },
+    toolText: { en: 'Do you handle Mexican CFDI invoices?', es: '¿Manejas facturas CFDI?' },
+    toolLink: {
+      en: 'Try my free XML to Excel converter (in Spanish)',
+      es: 'Prueba gratis mi convertidor de XML a Excel'
+    },
+    items: [
+      {
+        title: { en: 'Invoices and receipts', es: 'Facturas y recibos' },
+        description: {
+          en: 'Your team forwards a PDF or photo over WhatsApp or Telegram, and the data lands in your spreadsheet.',
+          es: 'Tu equipo manda el PDF o la foto por WhatsApp o Telegram y los datos llegan a tu hoja de cálculo.'
+        },
+        deliverable: {
+          en: 'the workflow, the connected spreadsheet and a confirmation for whoever sent the file.',
+          es: 'el flujo, la hoja conectada y una confirmación para quien envió el archivo.'
+        }
+      },
+      {
+        title: { en: 'Quotes', es: 'Cotizaciones' },
+        description: {
+          en: 'Customer details are entered once, and the system checks the options and prepares the comparison.',
+          es: 'Los datos del cliente se capturan una sola vez y el sistema consulta las opciones y arma el comparativo.'
+        },
+        deliverable: {
+          en: 'the connected quoting process, with your approval before anything reaches the customer if you want it.',
+          es: 'el cotizador conectado y, si quieres, tu aprobación antes de que algo llegue al cliente.'
+        }
+      },
+      {
+        title: { en: 'Leads into your CRM', es: 'Prospectos a tu CRM' },
+        description: {
+          en: 'Each form submission creates or finds the contact, opens the deal and saves the notes.',
+          es: 'Cada formulario crea o encuentra el contacto, abre el trato y guarda las notas.'
+        },
+        deliverable: {
+          en: 'the form connected to your CRM, without copying data by hand.',
+          es: 'el formulario conectado a tu CRM, sin copiar datos a mano.'
+        }
+      },
+      {
+        title: { en: 'Monitoring and alerts', es: 'Monitoreo y avisos' },
+        description: {
+          en: 'A script checks your links, bots or processes and messages your team when something breaks.',
+          es: 'Un script revisa tus enlaces, bots o procesos y avisa a tu equipo cuando algo falla.'
+        },
+        deliverable: {
+          en: 'the scheduled check and alerts over Telegram.',
+          es: 'la revisión programada y los avisos por Telegram.'
+        }
+      }
+    ]
+  },
+
   howItWork: {
     heading: { en: 'How I Work', es: 'Cómo Trabajo' },
     intro: {
@@ -104,8 +164,8 @@ export const translations = {
     },
     practiceHeading: { en: 'Other Builds', es: 'Otros Proyectos' },
     practiceIntro: {
-      en: 'Personal and practice projects — not paid client work, but they show the same skills in action.',
-      es: 'Proyectos personales y de práctica — no son trabajo pagado de un cliente, pero muestran las mismas habilidades en acción.'
+      en: 'Personal and practice projects — not paid client work. Some you can try right here.',
+      es: 'Proyectos personales y de práctica — no son trabajo pagado de un cliente. Algunos los puedes probar aquí mismo.'
     },
     quote: { en: 'Custom quote based on your case', es: 'Cotización según tu caso' },
     viewDetails: { en: 'View Details →', es: 'Ver Detalles →' },
@@ -114,6 +174,7 @@ export const translations = {
       exploresLabel: { en: '🎯 What It Explores', es: '🎯 Qué Explora' },
       useCasesLabel: { en: '💼 Use Cases', es: '💼 Casos de Uso' },
       technologiesLabel: { en: '🛠️ Technologies', es: '🛠️ Tecnologías' },
+      tryIt: { en: 'Try it now', es: 'Probar ahora' },
       viewOnGithub: { en: 'View on GitHub', es: 'Ver en GitHub' }
     } satisfies Record<string, Localized>
   },
@@ -187,7 +248,7 @@ export const translations = {
     submitLoading: { en: 'Sending...', es: 'Enviando...' },
     successToast: {
       en: '✓ Message sent successfully. I will get back to you soon.',
-      es: '✓ Mensaje enviado correctamente. Te contactaremos pronto.'
+      es: '✓ Mensaje enviado correctamente. Te respondo pronto.'
     },
     verificationError: {
       en: 'Please complete the security check',

@@ -1,6 +1,7 @@
 import { DynamicBackground } from './components/DynamicBackground'
 import { Hero } from './components/Hero'
 import { AboutMe } from './components/AboutMe'
+import { Services } from './components/Services'
 import { HowIWork } from './components/HowIWork'
 import { ProjectCarousel } from './components/ProjectCarousel'
 import { ContactForm } from './components/ContactForm'
@@ -26,6 +27,7 @@ function AppContent() {
 
       <Hero />
       <AboutMe />
+      <Services />
       <HowIWork />
       <ProjectCarousel
         projects={clientProjects}

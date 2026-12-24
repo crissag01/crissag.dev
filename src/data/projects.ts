@@ -14,6 +14,8 @@ export interface Project {
   image: string
   technologies: string[]
   repoUrl?: string
+  /** Page where a visitor can try the project. */
+  demoUrl?: string
   translations: {
     en: ProjectText
     es: ProjectText
@@ -134,25 +136,48 @@ export const projects: Project[] = [
     }
   },
   {
+    id: 9,
+    tier: 'practice',
+    image: '/projects/cfdi-reader.svg',
+    technologies: ['TypeScript', 'React', 'XML', 'CFDI 4.0'],
+    demoUrl: '/cfdi/',
+    translations: {
+      en: {
+        title: 'CFDI Invoice Reader',
+        description: 'Free tool that turns Mexican XML invoices into a spreadsheet',
+        fullDescription: 'Drop in any number of CFDI 3.3 or 4.0 files and get one table with issuer, recipient, VAT, withholdings and total, ready to open in Excel. It flags duplicates, unstamped invoices and totals that do not add up. Everything runs in the browser, so the files are never uploaded.',
+        problem: 'Copying data from XML invoices into a spreadsheet one by one is slow, and many online converters require uploading tax documents to someone else\'s server.',
+        useCases: ['Accounting firms that receive XML files from several clients', 'Small businesses reviewing their monthly expenses', 'Checking a batch of invoices for duplicates before recording them']
+      },
+      es: {
+        title: 'Lector de Facturas CFDI',
+        description: 'Herramienta gratuita que convierte facturas XML en una hoja de cálculo',
+        fullDescription: 'Sueltas los CFDI 3.3 o 4.0 que quieras y obtienes una tabla con emisor, receptor, IVA, retenciones y total, lista para abrir en Excel. Señala facturas repetidas, sin timbre o con totales que no cuadran. Todo ocurre en el navegador: los archivos nunca se suben.',
+        problem: 'Pasar los datos de cada XML a una hoja de cálculo es lento, y muchos convertidores en línea piden subir documentos fiscales a un servidor ajeno.',
+        useCases: ['Despachos contables que reciben XML de varios clientes', 'Pymes que revisan sus gastos del mes', 'Buscar facturas repetidas en un lote antes de registrarlas']
+      }
+    }
+  },
+  {
     id: 2,
     tier: 'practice',
     image: '/projects/Nas-3.jpeg',
-    technologies: ['JavaScript', 'HTML/CSS', 'Node.js', 'npm'],
+    technologies: ['React', 'TypeScript', 'Node.js', 'Express'],
     repoUrl: 'https://github.com/crissag01/crissag.dev/tree/Proyectos/Proyectos/NAS-Local',
     translations: {
       en: {
         title: 'Local NAS with File Upload (practice build)',
         description: 'Local storage server with a web interface',
-        fullDescription: 'A custom NAS server built with HTML, CSS, JavaScript, and Node.js (using npm fileupload). Upload, download, and organize files from a simple web interface, with search, categorization, and permission management.',
-        problem: 'Explores what teams without private cloud storage need: keeping sensitive files off third-party platforms without losing easy access.',
-        useCases: ['Teams with private-data policies', 'Secure local storage for sensitive files', 'Browser-accessible project file management']
+        fullDescription: 'A home file server with a React and TypeScript interface and a Node.js/Express backend. Upload, download, move, copy, rename and organize files from the browser, and check disk usage on the server. Designed for a trusted home network.',
+        problem: 'Explores how to keep files off third-party platforms without losing easy access.',
+        useCases: ['Sharing files between devices at home', 'Keeping personal files off third-party clouds', 'Browser-accessible project file management']
       },
       es: {
         title: 'NAS Local con File Upload (proyecto de práctica)',
         description: 'Sistema de almacenamiento local con interfaz web',
-        fullDescription: 'Servidor NAS personalizado desarrollado con HTML, CSS, JavaScript y Node.js usando npm fileupload. Permite subir, descargar y organizar archivos desde una interfaz web intuitiva. Incluye búsqueda, categorización y gestión de permisos.',
-        problem: 'Explora lo que necesitan los equipos sin almacenamiento en la nube privada: mantener archivos sensibles fuera de plataformas externas sin perder acceso fácil.',
-        useCases: ['Equipos con políticas de datos privados', 'Almacenamiento local seguro de archivos sensibles', 'Gestión de proyectos con acceso desde navegador']
+        fullDescription: 'Servidor de archivos casero con interfaz en React y TypeScript y backend en Node.js/Express. Permite subir, descargar, mover, copiar, renombrar y organizar archivos desde el navegador, y ver el uso del disco. Pensado para una red doméstica de confianza.',
+        problem: 'Explora cómo mantener archivos fuera de plataformas externas sin perder acceso fácil.',
+        useCases: ['Compartir archivos entre dispositivos en casa', 'Guardar archivos personales fuera de nubes de terceros', 'Gestión de proyectos con acceso desde navegador']
       }
     }
   },
@@ -160,22 +185,22 @@ export const projects: Project[] = [
     id: 5,
     tier: 'practice',
     image: '/projects/python-apps.svg',
-    technologies: ['Python', 'Pandas', 'Matplotlib', 'CLI'],
+    technologies: ['Python', 'FastAPI', 'SQLite', 'JavaScript'],
     repoUrl: 'https://github.com/crissag01/crissag.dev/tree/Proyectos/Proyectos/Organizador%20de%20Finanzas%20Python',
     translations: {
       en: {
         title: 'Personal Finance Organizer (practice build)',
-        description: 'Python app for financial analysis and organization',
-        fullDescription: 'A Python tool that automates organizing and analyzing financial data: processes transactions, generates expense reports, budget projections, and trend analysis. Simple CLI interface with report export.',
-        problem: 'Explores a common pain point for freelancers: disorganized spending with no clear reports or budget projections.',
-        useCases: ['Freelancers and founders with variable expenses', 'Monthly spending trend analysis', 'Automatic financial report generation']
+        description: 'Web app to track income, expenses and credit cards',
+        fullDescription: 'A web app with a Python (FastAPI) backend and a SQLite database. It records income, expenses and credit cards, stores the receipt for each transaction and shows a summary.',
+        problem: 'Explores a common pain point for freelancers: disorganized spending and receipts scattered everywhere.',
+        useCases: ['Freelancers and founders with variable expenses', 'Tracking credit card balances', 'Keeping receipts next to each expense']
       },
       es: {
         title: 'Organizador de Finanzas (proyecto de práctica)',
-        description: 'Aplicación en Python para análisis y organización financiera',
-        fullDescription: 'Herramienta en Python que automatiza la organización y análisis de datos financieros. Procesa transacciones, genera reportes de gastos, proyecciones presupuestarias y análisis de tendencias. Interfaz CLI intuitiva y exportación de reportes.',
-        problem: 'Explora un problema común para freelancers: gastos desorganizados sin reportes claros ni proyecciones presupuestarias.',
-        useCases: ['Freelancers y emprendedores con gastos variables', 'Análisis de tendencias de gasto mensual', 'Generación automática de reportes financieros']
+        description: 'App web para llevar ingresos, gastos y tarjetas de crédito',
+        fullDescription: 'App web con backend en Python (FastAPI) y base de datos SQLite. Registra ingresos, gastos y tarjetas de crédito, guarda el comprobante de cada movimiento y muestra un resumen.',
+        problem: 'Explora un problema común para freelancers: gastos desorganizados y comprobantes regados por todos lados.',
+        useCases: ['Freelancers y emprendedores con gastos variables', 'Llevar el control de las tarjetas de crédito', 'Guardar el comprobante junto a cada gasto']
       }
     }
   }

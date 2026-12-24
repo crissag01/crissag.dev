@@ -1,0 +1,210 @@
+.cfdi {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 1.5rem 1.25rem 4rem;
+  text-align: left;
+}
+
+.cfdi *,
+.cfdi *::before {
+  box-sizing: border-box;
+}
+
+.cfdi a {
+  color: var(--accent);
+}
+
+.cfdi-header {
+  max-width: 720px;
+  margin-bottom: 2rem;
+}
+
+.cfdi h1 {
+  margin: 1.5rem 0 0.75rem;
+  font-size: clamp(2rem, 6vw, 3.25rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.cfdi h2 {
+  font-size: 1.5rem;
+}
+
+.cfdi-drop {
+  padding: 2.5rem 1.25rem;
+  text-align: center;
+  background: var(--surface);
+  border: 2px dashed var(--accent-border);
+  border-radius: 16px;
+}
+
+.cfdi-drop.is-dragging {
+  border-color: var(--signal);
+  background: var(--accent-bg);
+}
+
+.cfdi-drop > p {
+  color: var(--text-h);
+  font-size: 1.15rem;
+}
+
+.cfdi-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.25rem 0;
+}
+
+.cfdi-drop .cfdi-actions {
+  justify-content: center;
+}
+
+.cfdi .cfdi-primary,
+.cfdi .cfdi-secondary {
+  padding: 0.7rem 1.2rem;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: #fff;
+  border: 1px solid var(--accent-border);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.cfdi .cfdi-primary {
+  /* Dark enough for white text to reach 4.5:1 */
+  background: #2f6bd0;
+}
+
+.cfdi .cfdi-secondary {
+  background: transparent;
+}
+
+.cfdi-note {
+  margin-top: 1rem;
+}
+
+.cfdi-failures {
+  padding: 1rem 1.25rem;
+  border: 1px solid #f0a35e;
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+
+.cfdi-failures ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1.25rem;
+}
+
+.cfdi-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  margin-top: 1.5rem;
+}
+
+.cfdi-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cfdi-summary span {
+  display: block;
+  font-size: 0.9rem;
+}
+
+.cfdi-summary strong {
+  color: var(--text-h);
+  font-size: 1.5rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.cfdi-table {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.cfdi table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.cfdi th,
+.cfdi td {
+  padding: 0.7rem 0.65rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--border);
+}
+
+.cfdi tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.cfdi th {
+  color: var(--text-h);
+  background: var(--code-bg);
+  white-space: nowrap;
+}
+
+.cfdi td:nth-child(4),
+.cfdi td:nth-child(5) {
+  min-width: 9rem;
+}
+
+.cfdi td small {
+  display: block;
+}
+
+.cfdi .num {
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.cfdi td:first-child,
+.cfdi td:nth-child(3) {
+  white-space: nowrap;
+}
+
+.cfdi .cfdi-warning td {
+  padding-top: 0;
+  color: #f7b77e;
+}
+
+.cfdi tr:has(+ .cfdi-warning) td {
+  border-bottom: 0;
+}
+
+.cfdi-cta {
+  margin: 3rem 0 2.5rem;
+  padding: 2rem 1.5rem;
+  background: var(--code-bg);
+  border: 1px solid var(--accent-border);
+  border-radius: 16px;
+}
+
+.cfdi-cta p,
+.cfdi-limits {
+  max-width: 65ch;
+}
+
+.cfdi-cta .cfdi-actions {
+  margin-bottom: 0;
+}
+
+.cfdi-limits ul {
+  margin: 0.5rem 0 1rem;
+  padding-left: 1.25rem;
+}

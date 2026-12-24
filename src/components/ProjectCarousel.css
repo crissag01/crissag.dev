@@ -280,3 +280,13 @@
 .project-link {
   color: #fff;
 }
+
+/* Always visible: touch and keyboard users have no hover. */
+.project-content .project-link {
+  margin-top: 1rem;
+  background: #2f6bd0;
+}
+
+.project-card:not(:has(.price-tag)) .project-link {
+  margin-top: auto;
+}

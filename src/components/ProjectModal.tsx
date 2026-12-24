@@ -74,6 +74,11 @@ export function ProjectModal({ project, isOpen, onClose }: ProjectModalProps) {
             </div>
           </div>
 
+          {project.demoUrl && (
+            <a href={project.demoUrl} className="modal-link">
+              {t('projects.modal.tryIt')} →
+            </a>
+          )}{' '}
           {project.repoUrl && (
             <a
               href={project.repoUrl}

@@ -27,6 +27,9 @@ type EventName =
   | 'project_opened'
   | 'contact_submitted'
   | 'contact_failed'
+  | 'tool_opened'
+  | 'cfdi_processed'
+  | 'cfdi_exported'
 
 /** Never pass anything a visitor typed: names, emails or messages. */
 export function track(event: EventName, properties?: Record<string, string | number>) {

@@ -58,17 +58,18 @@ export function ProjectCarousel({ projects, headingKey, introKey, sectionId }: P
                           </span>
                         ))}
                       </div>
-                      <button
-                        className="project-link"
-                        onClick={() => {
-                          track('project_opened', { project_id: project.id })
-                          setSelectedProject(project)
-                        }}
-                      >
-                        {t('projects.viewDetails')}
-                      </button>
                     </div>
                   </div>
+                  <button
+                    className="project-link"
+                    aria-label={`${t('projects.viewDetails')} ${text.title}`}
+                    onClick={() => {
+                      track('project_opened', { project_id: project.id })
+                      setSelectedProject(project)
+                    }}
+                  >
+                    {t('projects.viewDetails')}
+                  </button>
                 </div>
               </div>
             )

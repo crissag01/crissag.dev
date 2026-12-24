@@ -14,6 +14,7 @@ export default defineConfig({
       input: {
         main: resolve(import.meta.dirname, 'index.html'),
         en: resolve(import.meta.dirname, 'en/index.html'),
+        cfdi: resolve(import.meta.dirname, 'cfdi/index.html'),
         admin: resolve(import.meta.dirname, 'admin/index.html')
       }
     }
