@@ -48,23 +48,23 @@ export const projects: Project[] = [
   {
     id: 4,
     tier: 'client',
-    image: '/projects/n8n-facturas-1.jpg',
-    technologies: ['n8n', 'Telegram Bot', 'WhatsApp API', 'Google Sheets', 'JavaScript'],
+    image: '/projects/facturas-whatsapp-v3.webp',
+    technologies: ['n8n', 'WhatsApp API', 'Telegram Bot', 'LlamaParse', 'OpenAI', 'Google Sheets', 'JavaScript'],
     repoUrl: 'https://github.com/crissag01/crissag.dev/tree/Proyectos/Proyectos/Flujos%20n8n',
     translations: {
       en: {
         title: 'Invoice Capture Automation',
-        description: 'n8n workflows that read invoices sent over Telegram/WhatsApp and log them to Google Sheets',
-        fullDescription: 'n8n workflows where the sender just forwards an invoice (PDF or photo) over Telegram or WhatsApp. The file is read with OCR, an OpenAI model extracts the fields into structured data, the row is appended to Google Sheets, and the sender gets an instant confirmation. Result: less manual data entry, fewer transcription mistakes, and immediate receipt confirmation.',
-        problem: 'Invoices arrived as files in chat and were typed into spreadsheets by hand — slow, error-prone, and with no confirmation that anything was received.',
-        useCases: ['Teams that receive invoices or receipts over chat', 'Bookkeeping that needs data in a spreadsheet, not in screenshots', 'Instant receipt confirmation to the sender']
+        description: 'n8n workflow that reads invoices sent over WhatsApp, checks the total and logs them to Google Sheets without duplicates',
+        fullDescription: 'n8n workflow where the sender just forwards an invoice (PDF or photo) over WhatsApp and gets a receipt confirmation. LlamaParse reads the document and an OpenAI model extracts the fields into structured data. The workflow then checks that the total adds up, flags the invoice for review if something is off, and saves it to Google Sheets without repeating rows. If a step fails, it notifies the sender and triggers an error alert instead of failing silently. There is also a Telegram version. Result: less manual data entry and fewer transcription mistakes.',
+        problem: 'Invoices arrived as files in chat and were typed into spreadsheets by hand — slow, error-prone, and with no confirmation of receipt or warning when something didn\'t add up.',
+        useCases: ['Teams that receive invoices or receipts over chat', 'Bookkeeping that needs data in a spreadsheet, not in screenshots', 'Catching duplicate invoices or totals that do not add up']
       },
       es: {
         title: 'Automatización de Captura de Facturas',
-        description: 'Flujos de n8n que leen facturas enviadas por Telegram/WhatsApp y las registran en Google Sheets',
-        fullDescription: 'Flujos de n8n donde quien envía solo manda la factura (PDF o foto) por Telegram o WhatsApp. El archivo se lee con OCR, un modelo de OpenAI extrae los campos en datos estructurados, la fila se agrega a Google Sheets y el remitente recibe confirmación al instante. Resultado: menos captura manual, menos errores por transcripción y confirmación inmediata de recibido.',
-        problem: 'Las facturas llegaban como archivos por chat y se capturaban a mano en hojas de cálculo: lento, con errores y sin confirmación de recibido.',
-        useCases: ['Equipos que reciben facturas o recibos por chat', 'Contabilidad que necesita datos en una hoja, no en capturas', 'Confirmación inmediata de recibido al remitente']
+        description: 'Flujo de n8n que lee facturas enviadas por WhatsApp, revisa el total y las registra en Google Sheets sin duplicados',
+        fullDescription: 'Flujo de n8n donde quien envía solo manda la factura (PDF o foto) por WhatsApp y recibe confirmación de recibido. LlamaParse lee el documento y un modelo de OpenAI extrae los campos en datos estructurados. Después, el flujo comprueba que el total cuadre, marca la factura para revisión si algo falla y la guarda en Google Sheets sin repetir filas. Si un paso falla, avisa al remitente y dispara una alerta de error en lugar de fallar en silencio. También hay una versión para Telegram. Resultado: menos captura manual y menos errores de transcripción.',
+        problem: 'Las facturas llegaban como archivos por chat y se capturaban a mano en hojas de cálculo: lento, con errores y sin confirmación de recibido ni aviso cuando algo no cuadraba.',
+        useCases: ['Equipos que reciben facturas o recibos por chat', 'Contabilidad que necesita datos en una hoja, no en capturas', 'Detectar facturas repetidas o con totales que no cuadran']
       }
     }
   },
