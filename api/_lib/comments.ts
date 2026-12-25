@@ -35,16 +35,25 @@ function fromRow(row: CommentRow): Comment {
   }
 }
 
-export async function getApprovedComments(): Promise<Comment[]> {
+/** Public: emails must never be included here. */
+export async function getApprovedComments(): Promise<Omit<Comment, 'email'>[]> {
   const { data, error } = await getSupabase()
     .from('comments')
-    .select('*')
+    .select('id, name, project_id, comment, rating, created_at, approved')
     .eq('approved', true)
     .order('created_at', { ascending: false })
     .limit(50)
 
   if (error) throw error
-  return (data as CommentRow[]).map(fromRow)
+  return data.map((row) => ({
+    id: row.id,
+    name: row.name,
+    projectId: row.project_id,
+    comment: row.comment,
+    rating: row.rating,
+    createdAt: row.created_at,
+    approved: row.approved
+  }))
 }
 
 export async function getPendingComments(): Promise<Comment[]> {

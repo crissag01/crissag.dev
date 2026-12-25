@@ -42,7 +42,6 @@ tmp/
 *.tmp
 
 # Package manager
-package-lock.json
 yarn.lock
 .env*
 

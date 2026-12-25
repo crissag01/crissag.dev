@@ -49,6 +49,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     const sanitizedName = sanitizeInput(name)
     const sanitizedComment = sanitizeInput(comment)
     const sanitizedEmail = sanitizeInput(email)
+    const sanitizedProjectId = sanitizeInput(projectId)
 
     if (sanitizedName.length < 2) {
       return res.status(400).json({ success: false, error: 'Nombre demasiado corto' })
@@ -62,6 +63,10 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       return res.status(400).json({ success: false, error: 'Email inválido' })
     }
 
+    if (!/^\d{1,4}$/.test(sanitizedProjectId)) {
+      return res.status(400).json({ success: false, error: 'Proyecto inválido' })
+    }
+
     if (![1, 2, 3, 4, 5].includes(parseInt(rating))) {
       return res.status(400).json({ success: false, error: 'Calificación inválida' })
     }
@@ -70,7 +75,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       id: Date.now().toString(),
       name: sanitizedName,
       email: sanitizedEmail,
-      projectId: sanitizeInput(projectId),
+      projectId: sanitizedProjectId,
       comment: sanitizedComment,
       rating: parseInt(rating),
       approved: false

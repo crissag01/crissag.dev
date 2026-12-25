@@ -21,28 +21,30 @@ export async function checkRateLimit(req: VercelRequest): Promise<boolean> {
   // Fail open: if the database is unreachable, the contact form must keep
   // working. Turnstile still filters automated submissions.
   try {
-    return await countAndRecord(getClientIp(req))
+    const ip = getClientIp(req)
+    if (!(await isUnderLimit(ip))) return false
+    await recordEvent(ip)
+    return true
   } catch (error) {
     console.error('Rate limit unavailable:', error)
     return true
   }
 }
 
-/** Slows down guessing of the admin token. Only failed attempts are counted. */
-export async function allowFailedAdminAttempt(req: VercelRequest): Promise<boolean> {
-  try {
-    return await countAndRecord(`admin:${getClientIp(req)}`)
-  } catch (error) {
-    console.error('Rate limit unavailable:', error)
-    return true
-  }
-}
+const adminKey = (req: VercelRequest) => `admin:${getClientIp(req)}`
 
-async function countAndRecord(ip: string): Promise<boolean> {
-  const supabase = getSupabase()
+/**
+ * Limits guessing of the admin token. Both throw if the database is down:
+ * the admin routes need it anyway, so there is no reason to fail open.
+ */
+export const canAttemptAdmin = (req: VercelRequest) => isUnderLimit(adminKey(req))
+export const recordFailedAdminAttempt = (req: VercelRequest) => recordEvent(adminKey(req))
+
+// shortcut: count and insert are separate queries, so a parallel burst can exceed the limit; use one SQL function if that matters.
+async function isUnderLimit(ip: string): Promise<boolean> {
   const windowStart = new Date(Date.now() - WINDOW_MINUTES * 60 * 1000).toISOString()
 
-  const { count, error: countError } = await supabase
+  const { count, error: countError } = await getSupabase()
     .from('rate_limit_events')
     .select('id', { count: 'exact', head: true })
     .eq('ip', ip)
@@ -50,10 +52,11 @@ async function countAndRecord(ip: string): Promise<boolean> {
 
   if (countError) throw countError
 
-  if ((count ?? 0) >= MAX_REQUESTS) {
-    return false
-  }
+  return (count ?? 0) < MAX_REQUESTS
+}
 
+async function recordEvent(ip: string): Promise<void> {
+  const supabase = getSupabase()
   const { error: insertError } = await supabase
     .from('rate_limit_events')
     .insert({ ip })
@@ -70,6 +73,4 @@ async function countAndRecord(ip: string): Promise<boolean> {
     .then(({ error }) => {
       if (error) console.error('Rate limit cleanup failed:', error)
     })
-
-  return true
 }
